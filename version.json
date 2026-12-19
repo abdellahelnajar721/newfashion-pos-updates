@@ -1,8 +1,8 @@
 {
-  "version": "1.8.62",
-  "url": "https://raw.githubusercontent.com/abdellahelnajar721/newfashion-pos-updates/main/newfashion-pos-v1.8.62-update.zip",
-  "setup": "https://raw.githubusercontent.com/abdellahelnajar721/newfashion-pos-updates/main/NJR-POS-Setup-1.8.62.exe",
-  "setup_version": "1.8.62",
-  "setup_size": 50871109,
-  "setup_sha256": "048075f72b6e29690b56148d3aa5b0684321f056e0c5821da06fe29a4410160e"
+  "version": "1.8.63",
+  "url": "https://raw.githubusercontent.com/abdellahelnajar721/newfashion-pos-updates/main/newfashion-pos-v1.8.63-update.zip",
+  "setup": "https://raw.githubusercontent.com/abdellahelnajar721/newfashion-pos-updates/main/NJR-POS-Setup-1.8.63.exe",
+  "setup_version": "1.8.63",
+  "setup_size": 50863207,
+  "setup_sha256": "fdb142f4e8d894d91629d509894af6db79729cb6a3672f80eb8e7a84da162a8f"
 }
